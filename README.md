@@ -1,2 +1,4 @@
 # HTML-IT114L
-Don't Read Me
+
+
+I am Jayvee Bryan B Delmo, a 2nd year BCCS student of Mapua Malayan Colleges Laguna, nice to meet you!
